@@ -1,4 +1,4 @@
-```text
+```console
 ~/like-to/learn
 ❯ ls
 c  cpp  gdscript
